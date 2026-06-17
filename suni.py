@@ -1,4 +1,27 @@
-import random
+correct_pin = "1234"
+max_attempts = 3
 
-atm_code = random.randint(1000, 9999)
-print("Generated ATM code:", atm_code)
+for attempt in range(max_attempts):
+    entered_pin = input("Enter ATM PIN: ")
+
+    if entered_pin == correct_pin:
+        print("PIN accepted. Access granted.")
+        break
+    else:
+        print("Incorrect PIN.")
+
+else:
+    print("Card blocked. Too many incorrect attempts.")correct_pin = "1234"
+max_attempts = 3
+
+for attempt in range(max_attempts):
+    entered_pin = input("Enter ATM PIN: ")
+
+    if entered_pin == correct_pin:
+        print("PIN accepted. Access granted.")
+        break
+    else:
+        print("Incorrect PIN.")
+
+else:
+    print("Card blocked. Too many incorrect attempts.")
